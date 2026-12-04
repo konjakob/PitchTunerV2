@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory android:title="@string/general_settings" >
+        <ListPreference
+            android:title="@string/note_system"
+            android:summary="@string/note_system_desc"
+            android:key="prefNoteSystem"
+            android:entries="@array/noteSystems"
+            android:entryValues="@array/noteSystemValues"
+            android:defaultValue="0"
+            />
+
+        <EditTextPreference
+            android:key="prefRefNote"
+            android:title="@string/reference_pitch"
+            android:defaultValue="440"
+            android:summary="@string/reference_pitch_desc"
+            android:numeric="decimal"
+            />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/target_circle">
+        <de.envire.jwankel.pitchtuner.NumberPickerPreference
+            android:key="prefRing1"
+            android:title="@string/first_ring"
+            android:defaultValue="40"
+            android:summary="@string/first_ring_desc"
+            />
+        <de.envire.jwankel.pitchtuner.NumberPickerPreference
+            android:key="prefRing2"
+            android:title="@string/second_ring"
+            android:defaultValue="30"
+            android:summary="@string/second_ring_desc"/>
+        <de.envire.jwankel.pitchtuner.NumberPickerPreference
+            android:key="prefRing3"
+            android:title="@string/third_ring"
+            android:defaultValue="20"
+            android:summary="@string/third_ring_desc"/>
+        <de.envire.jwankel.pitchtuner.NumberPickerPreference
+            android:key="prefRing4"
+            android:title="@string/fourth_ring"
+            android:defaultValue="10"
+            android:summary="@string/fourth_ring_desc"/>
+    </PreferenceCategory>
+
+
+</PreferenceScreen>

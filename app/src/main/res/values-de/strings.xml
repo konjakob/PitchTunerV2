@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Stimmgerät</string>
+    <string name="note_system">Notennamen</string>
+    <string name="note_system_desc">Wähle die Notennamen</string>
+    <string name="reference_pitch">Referenzfrequenz</string>
+    <string name="reference_pitch_desc">Die Referenzfrequenz ist 440 Hz. In manchen Orchestern wird auf 442 Hz gestimmt.</string>
+    <string name="second_ring">Zweiter Ring</string>
+    <string name="target_circle">Zielgebiet</string>
+    <string name="fourth_ring">Vierter Ring</string>
+    <string name="first_ring">Erster äusserer Ring</string>
+    <string name="first_ring_desc">Über diesem Wert wird der erste Ring angezeigt.</string>
+    <string name="fourth_ring_desc">Über diesem Wert wird der vierte Ring angezeigt, darunter der grün gefüllte Kreis.</string>
+    <string name="general_settings">Allgemeine Einstellungen</string>
+    <string name="second_ring_desc">Über diesem Wert wird der zweite Ring angezeigt.</string>
+    <string name="target_circle_desc">Die Kreise geben an, wie nahe am Referenzton dein Ton ist.</string>
+    <string name="third_ring">Dritter Ring</string>
+    <string name="third_ring_desc">Über diesem Wert wird der dritte Ring angezeigt.</string>
+    <string name="audio_unavailable">Es kann nicht auf das Mikrofon zugegriffen werden.</string>
+    <string name="need_permission_audio">Zugriff auf das Mikofon ist notwending, damit die Tonhöhe berechnet werden kan</string>
+    <string name="de_h">h</string>
+    <string name="de_bb">b</string>
+</resources>

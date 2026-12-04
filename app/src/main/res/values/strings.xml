@@ -1,0 +1,94 @@
+<resources>
+    <string name="audio_unavailable">Can not access the microphone.</string>
+    <string name="need_permission_audio">Permission to access the audio is necessary to calculate the pitch.</string>
+    <string name="app_name">PitchTuner</string>
+    <string name="de_c" translatable="false">c</string>
+    <string name="de_cis" translatable="false">c#</string>
+    <string name="de_d" translatable="false">d</string>
+    <string name="de_dis" translatable="false">d#</string>
+    <string name="de_e" translatable="false">e</string>
+    <string name="de_f" translatable="false">f</string>
+    <string name="de_fis" translatable="false">f#</string>
+    <string name="de_g" translatable="false">g</string>
+    <string name="de_gis" translatable="false">g#</string>
+    <string name="de_a" translatable="false">a</string>
+    <string name="de_ais" translatable="false">a#</string>
+    <string name="de_h">b</string>
+    <string name="de_bb">b♭</string>
+    <string name="general_settings">General Settings</string>
+    <string name="note_system">Note System</string>
+    <string name="note_system_desc">Choose the names of the notes</string>
+    <string name="reference_pitch">Reference Pitch</string>
+    <string name="reference_pitch_desc">The reference pitch is normally 440 Hz. Some orchestras pitch to 442 Hz.</string>
+    <string name="target_circle">Target Circle</string>
+    <string name="target_circle_desc">The circles indicating how close you are to the note. The values are given in cents from 1 to 50</string>
+    <string name="first_ring">First (Outer) Ring</string>
+    <string name="first_ring_desc">Above this value the first outer ring is shown.</string>
+    <string name="second_ring">Second Ring</string>
+    <string name="second_ring_desc">Above this value the second outer ring is shown.</string>
+    <string name="third_ring">Third Ring</string>
+    <string name="third_ring_desc">Above this value the third ring is shown.</string>
+    <string name="fourth_ring">Fourth Ring</string>
+    <string name="fourth_ring_desc">Above this value the fourth ring is shown, and below the green filled circle.</string>
+
+    <string-array name="notes_de_sharp" translatable="false">
+        <item>@string/de_c</item>
+        <item>@string/de_cis</item>
+        <item>@string/de_d</item>
+        <item>@string/de_dis</item>
+        <item>@string/de_e</item>
+        <item>@string/de_f</item>
+        <item>@string/de_fis</item>
+        <item>@string/de_g</item>
+        <item>@string/de_gis</item>
+        <item>@string/de_a</item>
+        <item>@string/de_ais</item>
+        <item>@string/de_h</item>
+    </string-array>
+
+    <string-array name="notes_de_flat" translatable="false">
+        <item>@string/de_c</item>
+        <item>d♭</item>
+        <item>@string/de_d</item>
+        <item>e♭</item>
+        <item>@string/de_e</item>
+        <item>@string/de_f</item>
+        <item>g♭</item>
+        <item>@string/de_g</item>
+        <item>a♭</item>
+        <item>@string/de_a</item>
+        <item>@string/de_bb</item>
+        <item>@string/de_h</item>
+    </string-array>
+
+    <string-array name="notes_fr_sharp"  translatable="false">
+        <item>Do</item>
+        <item>Do#</item>
+        <item>Ré</item>
+        <item>Ré#</item>
+        <item>Mi</item>
+        <item>Fa</item>
+        <item>Fa#</item>
+        <item>Sol</item>
+        <item>Sol#</item>
+        <item>La</item>
+        <item>La#</item>
+        <item>Si</item>
+    </string-array>
+
+    <string-array name="notes_fr_flat"  translatable="false">
+        <item>Do</item>
+        <item>Ré♭</item>
+        <item>Ré</item>
+        <item>Mi♭</item>
+        <item>Mi</item>
+        <item>Fa</item>
+        <item>Sol♭</item>
+        <item>Sol</item>
+        <item>La♭</item>
+        <item>La</item>
+        <item>Si♭</item>
+        <item>Si</item>
+    </string-array>
+
+</resources>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:paddingBottom="@dimen/activity_vertical_margin"
+    android:paddingLeft="@dimen/activity_horizontal_margin"
+    android:paddingRight="@dimen/activity_horizontal_margin"
+    android:paddingTop="@dimen/activity_vertical_margin"
+    tools:context="de.envire.jwankel.pitchtuner.MainActivity"
+    android:background="@color/material_grey_600">
+
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+           android:id="@+id/scroll1"
+            >
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:id="@+id/linNotes">
+
+            </LinearLayout>
+
+        </HorizontalScrollView>
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="0 Hz"
+        android:gravity="center"
+        android:id="@+id/textView1"
+        android:textColor="@color/material_grey_50"
+        android:textSize="30dp"
+        android:layout_centerHorizontal="true" />
+
+
+    <de.envire.jwankel.pitchtuner.TargetCircle
+        android:id="@+id/viewTarget"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+
+
+    <de.envire.jwankel.pitchtuner.DrawView
+        android:id="@+id/myDrawView1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+
+    <de.envire.jwankel.pitchtuner.BackgroundView
+        android:id="@+id/myDrawViewBackground"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <de.envire.jwankel.pitchtuner.CentView
+        android:id="@+id/myCentBackground"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/ivSettings"
+        android:src="@drawable/ic_action_settings"
+        android:layout_alignParentBottom = "true"
+        android:layout_alignParentRight="true" />
+
+    </RelativeLayout>
+
