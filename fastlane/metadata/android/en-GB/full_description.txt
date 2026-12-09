@@ -1,0 +1,3 @@
+This application helps you to bring your instrument to tune, regardless if it's a violin, a trumpet or a cello. It also works for singing or whistling, it should just be a steady sound. The application automatically recognizes the note you are aiming for, and shows how far you are off the right pitch.
+
+This application needs to access the microphone to get the pitch you are playing or singing.

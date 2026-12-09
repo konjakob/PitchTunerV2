@@ -18,6 +18,7 @@ import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.Space
 import android.widget.TextView
+import androidx.annotation.VisibleForTesting
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
@@ -283,6 +284,12 @@ class MainActivity : AppCompatActivity() {
             lastN = n
             cv.setText(df1.format(f1), df1.format(f2), df1.format(f3), df1.format(f4), df1.format(f5))
         }
+    }
+
+    /** Shows a fixed pitch as if it had been detected. Used by the screenshot tests (fastlane screengrab). */
+    @VisibleForTesting
+    internal fun showNoteForScreenshot(pitchInHz: Float) {
+        onSoundNote(SoundNote(pitchInHz))
     }
 
     private fun centsToRatio(cents: Double): Double = 2.0.pow(cents / 1200.0)

@@ -1,0 +1,36 @@
+default_platform(:android)
+
+platform :android do
+  desc "Build the app and the test APK, then take screenshots on the running emulator"
+  lane :screenshots do
+    gradle(task: "clean")
+    gradle(task: "assemble", build_type: "Debug")
+    gradle(task: "assemble", build_type: "AndroidTest")
+    screengrab
+  end
+
+  desc "Upload only the screenshots to Google Play"
+  desc "Show the version codes of the releases in a track (default: production)"
+  lane :version_codes do |options|
+    track = options[:track] || "production"
+    codes = google_play_track_version_codes(track: track)
+    UI.message("Version codes in #{track}: #{codes.join(', ')}")
+  end
+
+  desc "Upload only the screenshots to Google Play"
+  desc "Usage: bundle exec fastlane upload_screenshots version_code:12 [track:production]"
+  lane :upload_screenshots do |options|
+    UI.user_error!("Please pass version_code:<number>, see `fastlane version_codes`") unless options[:version_code]
+
+    upload_to_play_store(
+      track: options[:track] || "production",
+      version_code: options[:version_code].to_i,
+      skip_upload_apk: true,
+      skip_upload_aab: true,
+      skip_upload_metadata: true,
+      skip_upload_changelogs: true,
+      skip_upload_images: true,
+      skip_upload_screenshots: false
+    )
+  end
+end

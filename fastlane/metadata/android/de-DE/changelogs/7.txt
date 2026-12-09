@@ -1,0 +1,1 @@
+Aktualisierung für die Unterstützung von neuen Android Versionen.

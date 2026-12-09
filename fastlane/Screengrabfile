@@ -1,0 +1,14 @@
+app_package_name("de.envire.jwankel.pitchtuner")
+
+app_apk_path("app/build/outputs/apk/debug/app-debug.apk")
+tests_apk_path("app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk")
+test_instrumentation_runner("androidx.test.runner.AndroidJUnitRunner")
+use_tests_in_packages(["de.envire.jwankel.pitchtuner.screenshots"])
+use_adb_root(true)
+
+# Add "de-DE" etc. once the app has translated strings
+locales(["en-GB", "de-DE"])
+
+# Screenshots go to fastlane/metadata/android/<locale>/images/phoneScreenshots,
+# where upload_to_play_store (supply) picks them up.
+clear_previous_screenshots(true)

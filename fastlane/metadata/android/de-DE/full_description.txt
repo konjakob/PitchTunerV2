@@ -1,0 +1,5 @@
+Mit dieser App kannst du dein Instrument, egal ob es sich um eine Geige, eine Trompete oder ein Cello handelt, stimmen. Die App kann auch zum Singen oder Pfeifen verwendet werden, es sollte nur ein gleichmäßiger Ton sein. Die Anwendung erkennt automatisch die gewünschte Note und zeigt an, wie weit der Ton von der richtigen Tonhöhe abweichen.
+
+Es ist möglich den Referenzton anzupassen, z.B. auf 442 Hz für Orchester die nicht auf 440 Hz stimmen.
+
+Um die Tonhöhe zu erkennen muss die App auf das Mikrofon zugreifen.
